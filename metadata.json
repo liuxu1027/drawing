@@ -1,0 +1,6 @@
+{
+  "name": "矩构CAD",
+  "description": "移动端 2D/3D 参数化工程结构与空间制图工具，支持约束求解、特征树建模、历史回退与 DXF/PDF/GLB/STL/PNG 导出。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
